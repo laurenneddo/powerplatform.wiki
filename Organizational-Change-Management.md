@@ -1,5 +1,3 @@
-## Organizational Change Management
-
 **Tools:** `PowerApps` `Power Automate` `Sharepoint` `Teams Integration`
 
 ### Overview 
