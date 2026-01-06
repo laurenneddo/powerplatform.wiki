@@ -1,12 +1,12 @@
 **Tools:** `PowerApps` `Power Automate` `Sharepoint` `Teams Integration`
 
-### Overview 
+## Overview 
 This project is an Organizational Change Management (OCM) application designed to centralize change requests, improve visibility across stakeholders, and support structured adoption of organizational initiatives. The solution replaces fragmented email and spreadsheet-based tracking with a streamlined, role-based Power Platform application.
 
-### Solution
+## Solution
 I designed and built a Power Apps solution supported by Power Automate workflows and a SharePoint data framework to manage change initiatives from intake through execution and closure. The app centralizes change data, enforces consistent processes, and automates communication and approvals—while remaining intuitive for non-technical users.
 
-### Key Features
+## Key Features
 **Power Apps (Canvas App)**
 * Change request intake and tracking
 * Role-based screen visibility (requestors, change managers, approvers)
