@@ -1,4 +1,4 @@
-## Tools
+## Tools & Integrations
 `PowerApps` `Power Automate` `Sharepoint` `Teams Integration`
 
 ## Overview 
